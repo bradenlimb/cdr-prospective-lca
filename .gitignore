@@ -1,0 +1,37 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.Rhistory
+.RData
+.Rproj.user/
+.env
+config.yml
+Ecoinvent Databases/
+ecoinvent*/
+brightway*/
+*.sqlite3
+*.db
+~$*
+Publication/Figures/Figure 4 panels/
+Rplots.pdf
+*.nickel-update.xlsx
+
+# Session handoff notes (kept locally and in Basic Memory, not published)
+HANDOFF.md
+# Local working note for the analysis machine, not published
+AGENTS.md
+
+# ecoinvent-derived data: not redistributable under the ecoinvent licence
+# (decision 37). Kept only on the licensed analysis machine; given to reviewers
+# in the confidential workbook. Regenerate with 01-04f, 05a and 06a.
+data/derived_licensing_review/
+export/background_activity_metadata/
+export/co2_transport_storage_traci.csv
+export/co2_transport_storage_stages.csv
+export/renewable_storage_traci.csv
+export/renewable_storage_components_gwp.csv
+Plotting/plot_long_traci_by_input.xlsx
+outputs/monte_carlo_analysis/native_background_library.csv.gz
+outputs/monte_carlo_analysis/cts_distance_factors.csv
+Publication/*Confidential*

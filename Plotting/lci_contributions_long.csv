@@ -1,0 +1,505 @@
+Technology,Scenario,Scenario_full,Year,Plotting,LCI,Impact,Value
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,2.5876320215696005
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,155.43552187102347
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,91.92407333735795
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,1.9028872542239998
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,151.8974138957817
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,84.9124356597245
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,1.1037216914118
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,148.3642053393034
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,75.78631790106525
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.9520616992098
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,147.48229897093316
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,71.082349463857
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.0
+DAC (Natural Gas),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,2.5876320215696005
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,190.87996840527975
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,91.92407333735795
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,1.9028872542239998
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,123.88183198031676
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,84.9124356597245
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,1.1037216914118
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,41.86025978124695
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,75.78631790106525
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.9520616992098
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,33.20445419170077
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,71.082349463857
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.0
+DAC (Electric Grid),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,282.93075970749544
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,161.06249540880557
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,376.12584591479725
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,10.941679306246163
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,-77.13472605845331
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,208.8878235330415
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,104.53017758364369
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,335.56187561438554
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,10.395895020204561
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,-73.3863344496957
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,117.69929239885062
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,35.32124379082833
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,281.0463631574883
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,9.250700507154496
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,-66.87932501488021
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,104.33353216565727
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,28.01756672259997
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,188.3155051379196
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,8.11133028753518
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,-58.719339829099766
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.0
+Carbon Mineralization,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,40.192470859802995
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,42.30538063038337
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.20407194214766422
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0003672959777585297
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.344952204731912
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,7.629163881727273
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,38.329074945215034
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,27.456354372340392
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.19933829232982847
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.000367267704341948
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.28857607495992227
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,7.326066246766519
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,35.574866886333254
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,9.277632630221019
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.1879545980443133
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0003672192647232328
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.20330382461441385
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,6.535774164814384
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,31.946920694153594
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,7.359216815362666
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.17058989393742052
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.00036714586024745897
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.05140282772443644
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.0
+Biomass Burial,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,5.307204317543002
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,1.4707311751866923
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,37.70296082627936
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,6.264827145182951
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.7671674002136465
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,60.69354897741822
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,1.4041450646398264
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,24.469366258090872
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,5.952329939323901
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.7400836744018376
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,58.282266242164525
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,1.2848486906452337
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,8.26831515059375
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,5.296631168498567
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.6966693442197057
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,51.995124960888475
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,1.1204161268568986
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,6.558604583324384
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,4.644267186654447
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,0.0
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.6378528388534522
+Enhanced Rock Weathering,SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,42.22128010009847
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,CO2 Transport and Storage,Global warming,2.5876320215696005
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Excavation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Glycine,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,H2SO4,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Land Use Change,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Mining,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,NaOH,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Natural Gas Heat,Global warming,91.92407333735795
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Renewable Electricity + Storage,Global warming,29.648850962219164
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Spreading,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2020,2020.0,2.0,Transport,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,CO2 Transport and Storage,Global warming,1.9028872542239998
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Excavation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Glycine,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,H2SO4,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Land Use Change,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Mining,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,NaOH,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Natural Gas Heat,Global warming,84.9124356597245
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Renewable Electricity + Storage,Global warming,23.93416505740353
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Spreading,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2030,2030.0,2.0,Transport,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,CO2 Transport and Storage,Global warming,1.1037216914118
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Excavation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Glycine,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,H2SO4,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Land Use Change,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Mining,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,NaOH,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Natural Gas Heat,Global warming,75.78631790106525
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Renewable Electricity + Storage,Global warming,18.028298728973997
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Spreading,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2040,2040.0,2.0,Transport,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Ammonium Nitrate,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Biomass Cultivation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,CO2 Transport and Storage,Global warming,0.9520616992098
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,DAC CO2 supply,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Diesel Combustion,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Electricity Mix,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Excavation,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Glycine,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,H2SO4,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Industrial CO2,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Land Use Change,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Mining,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,NaOH,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Electricity,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Natural Gas Heat,Global warming,71.082349463857
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,"Nickel, class 1",Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Plastic Sheets,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Renewable Electricity + Storage,Global warming,10.664043148646318
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Spreading,Global warming,0.0
+DAC (Renewable + Storage),SSP2-RCP26,ecoinvent391_cutoff_SSP2-RCP26_2050,2050.0,2.0,Transport,Global warming,0.0

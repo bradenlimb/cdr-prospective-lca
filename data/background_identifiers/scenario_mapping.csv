@@ -1,0 +1,286 @@
+Model input,Database,Scenario,Year,Activity name,Reference product,Geography,Unit
+Natural Gas,ecoinvent391_cutoff,Default,0,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for natural gas, high pressure","natural gas, high pressure",RoW,cubic meter
+Natural Gas Heat,ecoinvent391_cutoff,Default,0,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Heat,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"heat production, natural gas, at industrial furnace low-NOx >100kW","heat, district or industrial, natural gas",RoW,megajoule
+Natural Gas Electricity,ecoinvent391_cutoff,Default,0,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Natural Gas Electricity,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"electricity production, natural gas, combined cycle power plant","electricity, high voltage",US-WECC,kilowatt hour
+Mining,ecoinvent391_cutoff,Default,0,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+Mining,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"iron ore mine operation, 46% Fe","iron ore, crude ore, 46% Fe",GLO,kilogram
+H2SO4,ecoinvent391_cutoff,Default,0,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,sulfuric acid production,sulfuric acid,RoW,kilogram
+H2SO4,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,sulfuric acid production,sulfuric acid,RoW,kilogram
+NaOH,ecoinvent391_cutoff,Default,0,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+NaOH,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,sodium hydroxide to generic market for neutralising agent,"neutralising agent, sodium hydroxide-equivalent",GLO,kilogram
+Glycine,ecoinvent391_cutoff,Default,0,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,market for glycine,glycine,GLO,kilogram
+Glycine,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,market for glycine,glycine,GLO,kilogram
+Transport,ecoinvent391_cutoff,Default,0,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Transport,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"transport, freight, lorry, all sizes, EURO6 to generic market for transport, freight, lorry, unspecified","transport, freight, lorry, unspecified",RoW,ton kilometer
+Land Use Change,ecoinvent391_cutoff,Default,0,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Land Use Change,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for land use change, annual crop","land use change, annual crop",US,hectare
+Excavation,ecoinvent391_cutoff,Default,0,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Excavation,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for excavation, hydraulic digger","excavation, hydraulic digger",GLO,cubic meter
+Plastic Sheets,ecoinvent391_cutoff,Default,0,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Plastic Sheets,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for extrusion of plastic sheets and thermoforming, inline","extrusion of plastic sheets and thermoforming, inline",GLO,kilogram
+Electricity Mix SERC,ecoinvent391_cutoff,Default,0,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix SERC,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff,Default,0,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix WECC,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"electricity, high voltage, production mix","electricity, high voltage",US-WECC,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff,Default,0,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix TRE,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"electricity, high voltage, production mix","electricity, high voltage",US-TRE,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff,Default,0,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Electricity Mix,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"electricity, high voltage, production mix","electricity, high voltage",US-SERC,kilowatt hour
+Ammonium Nitrate,ecoinvent391_cutoff,Default,0,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Ammonium Nitrate,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,market for ammonium nitrate,ammonium nitrate,RoW,kilogram
+Diesel,ecoinvent391_cutoff,Default,0,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for diesel, low-sulfur","diesel, low-sulfur",RoW,kilogram
+Diesel Combustion,ecoinvent391_cutoff,Default,0,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Diesel Combustion,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"diesel, burned in agricultural machinery","diesel, burned in agricultural machinery",GLO,megajoule
+Spreading,ecoinvent391_cutoff,Default,0,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+Spreading,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"fertilising, by broadcaster","fertilising, by broadcaster",RoW,hectare
+"Nickel, class 1",ecoinvent391_cutoff,Default,0,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+"Nickel, class 1",ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"market for nickel, class 1","nickel, class 1",GLO,kilogram
+Biomass Cultivation,ecoinvent391_cutoff,Default,0,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,miscanthus production,"miscanthus, chopped",RoW,kilogram
+Biomass Cultivation,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,miscanthus production,"miscanthus, chopped",RoW,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-Base_2020,SSP2-Base,2020,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-Base_2030,SSP2-Base,2030,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-Base_2040,SSP2-Base,2040,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-Base_2050,SSP2-Base,2050,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP26_2020,SSP2-RCP26,2020,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP26_2030,SSP2-RCP26,2030,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP26_2040,SSP2-RCP26,2040,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP26_2050,SSP2-RCP26,2050,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP19_2020,SSP2-RCP19,2020,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP19_2030,SSP2-RCP19,2030,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP19_2040,SSP2-RCP19,2040,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram
+CO2 Transport and Storage,ecoinvent391_cutoff_SSP2-RCP19_2050,SSP2-RCP19,2050,"carbon dioxide compression, transport and storage","carbon dioxide, stored",USA,kilogram

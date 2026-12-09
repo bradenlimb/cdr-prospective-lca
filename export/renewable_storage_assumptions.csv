@@ -1,0 +1,10 @@
+Parameter,Value,Unit or geography
+PV activity,"electricity production, photovoltaic, 570kWp open ground installation, multi-Si",US-SERC
+Battery activity,"market for battery, Li-ion, LFP, rechargeable, prismatic",GLO
+Round-trip efficiency,0.85,fraction
+Battery lifetime,15.0,years
+Cycling frequency,1.0,cycles/day
+Battery pack mass,203.0,kg
+Battery pack gross energy,23.5,kWh
+PV input per delivered electricity,1.1764705882352942,kWh/kWh
+Battery production per delivered electricity,0.0018562015304518775,kg/kWh

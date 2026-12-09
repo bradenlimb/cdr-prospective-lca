@@ -1,0 +1,13 @@
+{
+  "iterations": 10000,
+  "background_native_draws": 500,
+  "random_seed": 20261103,
+  "functional_unit": "1 metric tonne gross atmospheric CO2 removed and durably stored",
+  "dac_combustion_co2_accounting": "Direct fossil CO2 from natural-gas process heat is co-captured. It is removed from the heat activity's direct GWP and receives the same sampled transport and storage service. The background multiplier for heat applies to the upstream part only (decision 44). DAC gas (Keith et al. 2018, LHV) is linked at 0.967 MJ furnace heat per MJ gas (decision 43). Total stored CO2 therefore exceeds atmospheric CO2 captured, while net removal is atmospheric capture minus residual lifecycle GHG emissions.",
+  "interval": "5th to 95th percentile",
+  "background_method": "Joint native ecoinvent 3.9.1 cutoff draws were bootstrapped as complete rows and scaled to premise scenario/year deterministic central factors.",
+  "premise_uncertainty_issue": "Direct sampling was not used because each premise database contains 151 malformed triangular uncertainty records and yielded singular technosphere matrices.",
+  "cts_uncertainty": "CO2 pipeline distance sampled triangularly at 50/200/500 km; premise 50 km pipeline/booster/injection inventory (initial compression excluded, decision 42) and scenario-specific per-km slope held deterministic.",
+  "renewable_storage_case": "Grid-DAC electricity demand supplied by U.S.-SERC PV (570 kWp open-ground multi-Si) with LFP battery storage supplying the full daily load (best-case annual energy balance; no curtailment). Round-trip efficiency sampled triangularly at 80/85/90%; battery lifetime sampled at 10/15/20 years; one cycle per day; natural-gas process heat retained.",
+  "scenario_handling": "Each pathway and year calculated separately; discrete SI cases retained."
+}

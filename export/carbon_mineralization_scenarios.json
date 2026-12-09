@@ -1,0 +1,436 @@
+{
+  "definitions": [
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel product": "Class 1 refined nickel",
+      "Nickel displacement": 1.0,
+      "Allocation method": "System expansion",
+      "Model technology label": "Carbon Mineralization"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel product": "Class 1 refined nickel",
+      "Nickel displacement": 0.5,
+      "Allocation method": "System expansion",
+      "Model technology label": "Carbon Mineralization - 50% Ni displacement (SI)"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel product": "Class 1 refined nickel",
+      "Nickel displacement": 0.0,
+      "Allocation method": "System expansion",
+      "Model technology label": "Carbon Mineralization - 0% Ni displacement (SI)"
+    }
+  ],
+  "results": [
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2020,
+      "Climate impact ratio": 0.7539253068224409,
+      "Net removal (tCO2)": 127958.8404523308,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-Base",
+      "Year": 2020,
+      "Climate impact ratio": 0.7924926032081393,
+      "Net removal (tCO2)": 107903.8463317676,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2020,
+      "Climate impact ratio": 0.8310598995938377,
+      "Net removal (tCO2)": 87848.85221120436,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2030,
+      "Climate impact ratio": 0.6728277248395118,
+      "Net removal (tCO2)": 170129.5830834538,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-Base",
+      "Year": 2030,
+      "Climate impact ratio": 0.7109924694192945,
+      "Net removal (tCO2)": 150283.9159019669,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2030,
+      "Climate impact ratio": 0.7491572139990771,
+      "Net removal (tCO2)": 130438.2487204799,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2040,
+      "Climate impact ratio": 0.6798178314227612,
+      "Net removal (tCO2)": 166494.7276601642,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-Base",
+      "Year": 2040,
+      "Climate impact ratio": 0.7174865707943359,
+      "Net removal (tCO2)": 146906.9831869454,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2040,
+      "Climate impact ratio": 0.7551553101659103,
+      "Net removal (tCO2)": 127319.2387137266,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2050,
+      "Climate impact ratio": 0.6451040541768318,
+      "Net removal (tCO2)": 184545.8918280475,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-Base",
+      "Year": 2050,
+      "Climate impact ratio": 0.6822559518222975,
+      "Net removal (tCO2)": 165226.9050524053,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-Base",
+      "Year": 2050,
+      "Climate impact ratio": 0.7194078494677633,
+      "Net removal (tCO2)": 145907.9182767631,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2020,
+      "Climate impact ratio": 0.7539201930274486,
+      "Net removal (tCO2)": 127961.4996257267,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2020,
+      "Climate impact ratio": 0.7924871768735697,
+      "Net removal (tCO2)": 107906.6680257437,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2020,
+      "Climate impact ratio": 0.8310541607196907,
+      "Net removal (tCO2)": 87851.83642576082,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2030,
+      "Climate impact ratio": 0.3539540208557025,
+      "Net removal (tCO2)": 335943.9091550347,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2030,
+      "Climate impact ratio": 0.3866850173531884,
+      "Net removal (tCO2)": 318923.790976342,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2030,
+      "Climate impact ratio": 0.4194160138506743,
+      "Net removal (tCO2)": 301903.6727976493,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2040,
+      "Climate impact ratio": 0.2247697294253962,
+      "Net removal (tCO2)": 403119.740698794,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2040,
+      "Climate impact ratio": 0.2540382201562121,
+      "Net removal (tCO2)": 387900.1255187697,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2040,
+      "Climate impact ratio": 0.2833067108870279,
+      "Net removal (tCO2)": 372680.5103387455,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2050,
+      "Climate impact ratio": 0.2135468100319406,
+      "Net removal (tCO2)": 408955.6587833909,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2050,
+      "Climate impact ratio": 0.2418348071031229,
+      "Net removal (tCO2)": 394245.9003063761,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP19",
+      "Year": 2050,
+      "Climate impact ratio": 0.2701228041743053,
+      "Net removal (tCO2)": 379536.1418293613,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2020,
+      "Climate impact ratio": 0.7539260542788911,
+      "Net removal (tCO2)": 127958.4517749766,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2020,
+      "Climate impact ratio": 0.7924934173081178,
+      "Net removal (tCO2)": 107903.4229997788,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2020,
+      "Climate impact ratio": 0.8310607803373444,
+      "Net removal (tCO2)": 87848.3942245809,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2030,
+      "Climate impact ratio": 0.5859894373015796,
+      "Net removal (tCO2)": 215285.4926031786,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2030,
+      "Climate impact ratio": 0.6226826045264274,
+      "Net removal (tCO2)": 196205.0456462578,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2030,
+      "Climate impact ratio": 0.6593757717512753,
+      "Net removal (tCO2)": 177124.5986893369,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2040,
+      "Climate impact ratio": 0.3764382748394415,
+      "Net removal (tCO2)": 324252.0970834905,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2040,
+      "Climate impact ratio": 0.4098779373468816,
+      "Net removal (tCO2)": 306863.4725796216,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2040,
+      "Climate impact ratio": 0.4433175998543217,
+      "Net removal (tCO2)": 289474.8480757527,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 100% Ni displacement",
+      "Classification": "Main CDR case",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 1.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2050,
+      "Climate impact ratio": 0.2700585944846122,
+      "Net removal (tCO2)": 379569.5308680016,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 50% Ni displacement",
+      "Classification": "CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.5,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2050,
+      "Climate impact ratio": 0.2994182643991621,
+      "Net removal (tCO2)": 364302.5025124357,
+      "Net removal status": "Net removal"
+    },
+    {
+      "Scenario label": "DAC CO2 + 0% Ni displacement",
+      "Classification": "Conservative CDR sensitivity",
+      "CO2 source": "Direct air capture (electric-grid configuration)",
+      "Nickel displacement": 0.0,
+      "Scenario": "SSP2-RCP26",
+      "Year": 2050,
+      "Climate impact ratio": 0.328777934313712,
+      "Net removal (tCO2)": 349035.4741568698,
+      "Net removal status": "Net removal"
+    }
+  ],
+  "notes": [
+    "The recovered nickel yield is 2.32 kg Class 1 nickel per tonne of olivine.",
+    "The main case assumes one-to-one displacement of the ecoinvent 3.9.1 global market for Class 1 nickel.",
+    "The 50% and 0% cases change only the nickel displacement fraction.",
+    "All TRACI impacts use one metric tonne of atmospheric CO2 removed and durably stored as the common functional unit.",
+    "A climate impact ratio below 1 kg CO2e emitted per kg CO2 stored indicates net removal before considering storage reversal."
+  ]
+}

@@ -1,0 +1,5 @@
+report_file,library,library_version,report_timestamp,source_database,databases_written_that_day
+change_report 2025-07-02.xlsx,premise,2.2.9,2025-07-02 17:11:31,ecoinvent391_cutoff,"SSP2-Base 2020/2030/2050; SSP2-RCP26 2020/2030/2040/2050; SSP2-RCP19 2020/2030/2040"
+change_report 2025-07-03.xlsx,premise,2.2.9,2025-07-03 10:16:59,ecoinvent391_cutoff,SSP2-RCP19 2050
+change_report 2025-07-08.xlsx,premise,2.2.9,2025-07-08 11:47:32,ecoinvent391_cutoff,SSP2-Base 2040
+change_report 2025-07-24.xlsx,premise,2.2.9,2025-07-24 14:57:38,ecoinvent391_cutoff,SSP2-Base 2035 (not used in the analysis)

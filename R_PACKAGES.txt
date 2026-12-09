@@ -1,0 +1,23 @@
+R packages for the figure scripts (Plotting/fig2-fig5), R 4.3.3.
+
+The exact versions, with all dependencies, are pinned in renv.lock
+(written 2026-11-16 from the library that produced the published figures).
+To install them into a project library:
+
+    Rscript -e 'install.packages("renv"); renv::restore(lockfile = "renv.lock")'
+
+Direct dependencies:
+
+readxl 1.4.3
+ggplot2 3.5.2
+dplyr 1.1.4
+RColorBrewer 1.1.3
+patchwork 1.2.0
+magick 2.8.7
+tibble 3.2.1
+tidyr 1.3.1
+stringr 1.5.1
+forcats 1.0.0
+cowplot 1.1.3
+scales 1.3.0
+readr 2.1.5

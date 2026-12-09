@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Prospective life cycle assessment of four carbon dioxide removal pathways: code and data"
+type: software
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-16"
+repository-code: "https://github.com/bradenlimb/cdr-prospective-lca"
+keywords:
+  - carbon dioxide removal
+  - prospective life cycle assessment
+  - direct air capture
+  - enhanced rock weathering
+  - biomass burial
+  - carbon mineralization
+  - premise
+  - brightway
+authors:
+  - family-names: Limb
+    given-names: Braden J.
+    affiliation: Colorado State University
+  - family-names: Rustandi
+    given-names: Rendi A.
+    affiliation: National Institute of Advanced Industrial Science and Technology (AIST)
+  - family-names: Morimoto
+    given-names: Shinichirou
+    affiliation: National Institute of Advanced Industrial Science and Technology (AIST)
+  - family-names: Ghaderi
+    given-names: Sepehr
+    affiliation: Virginia Tech
+  - family-names: Zhang
+    given-names: Wencai
+    affiliation: Virginia Tech
+  - family-names: Quinn
+    given-names: Jason C.
+    affiliation: Colorado State University
+preferred-citation:
+  type: article
+  title: "Prospective Life Cycle Assessment of Four Carbon Dioxide Removal Pathways"
+  journal: "Environmental Science & Technology"
+  status: submitted
+  authors:
+    - family-names: Limb
+      given-names: Braden J.
+      affiliation: Colorado State University
+    - family-names: Rustandi
+      given-names: Rendi A.
+      affiliation: National Institute of Advanced Industrial Science and Technology (AIST)
+    - family-names: Morimoto
+      given-names: Shinichirou
+      affiliation: National Institute of Advanced Industrial Science and Technology (AIST)
+    - family-names: Ghaderi
+      given-names: Sepehr
+      affiliation: Virginia Tech
+    - family-names: Zhang
+      given-names: Wencai
+      affiliation: Virginia Tech
+    - family-names: Quinn
+      given-names: Jason C.
+      affiliation: Colorado State University

@@ -1,0 +1,76 @@
+1016	./.gitignore
+3785	./01_import_ecoinvent.py
+2404	./02_create_climate_method.py
+3273	./03_generate_premise_databases.py
+9938	./04a_extract_background_factors.py
+5930	./04b_extract_nickel_factors.py
+10447	./04d_build_co2_transport_storage.py
+7786	./04e_build_renewable_storage.py
+15223	./04f_export_background_metadata.py
+6469	./05a_technology_calculations.py
+2870	./05b_sensitivity_calculations.py
+7299	./05c_mineralization_scenarios.py
+33543	./06a_monte_carlo_analysis.py
+3501	./06b_erw_timing_sensitivity.py
+68789	./07_build_supporting_information.py
+2054	./CITATION.cff
+1068	./LICENSE
+1202	./LICENSE-DATA.md
+14673	./Plotting/fig2_prospective_trajectories.R
+9784	./Plotting/fig3_foreground_contributions.R
+10748	./Plotting/fig4_tornado_sensitivity.R
+5249	./Plotting/fig5_monte_carlo_violin.R
+58537	./Plotting/lci_contributions_long.csv
+57380	./Plotting/plot_long_traci_by_tech.xlsx
+2360040	./Plotting/plot_long_traci_by_tech_sensitivity.xlsx
+33955	./Publication/Figures/Figure 1 - system boundaries.drawio
+953214	./Publication/Figures/Figure 1 - system boundaries.png
+654674	./Publication/Figures/Figure 2 - Combined Figure with Labels USE.png
+1852954	./Publication/Figures/Figure 2 - Combined Figure with Labels.pptx
+20020	./Publication/Figures/Figure 2 - prospective climate impact ratio.pdf
+873392	./Publication/Figures/Figure 2 - prospective climate impact ratio.png
+27451	./Publication/Figures/Figure 3 - foreground contribution analysis.pdf
+367055	./Publication/Figures/Figure 3 - foreground contribution analysis.png
+1520972	./Publication/Figures/Figure 4 - Sensitivity Figure USE.png
+608757	./Publication/Figures/Figure 4 - Sensitivity Figure.pdf
+6631224	./Publication/Figures/Figure 4 - Sensitivity Figure.pptx
+35955	./Publication/Figures/Figure 4 - foreground tornado sensitivity.pdf
+671086	./Publication/Figures/Figure 4 - foreground tornado sensitivity.png
+15730	./Publication/Figures/Figure 4 - plotted sensitivity values.csv
+59925	./Publication/Figures/Figure 5 - Monte Carlo uncertainty.pdf
+472634	./Publication/Figures/Figure 5 - Monte Carlo uncertainty.png
+242010	./Publication/Figures/Figure S - Carbon mineralization scenarios.png
+235479	./Publication/Limb et al - Supplementary Information.xlsx
+23683	./README.md
+31574	./REPRODUCIBILITY_WORKFLOW.md
+532	./R_PACKAGES.txt
+944297	./_Technology Values All.xlsx
+192	./config.example.env
+5699	./config.py
+3957	./data/background_identifiers/activities.csv
+1282	./data/background_identifiers/constructed_inputs.csv
+43996	./data/background_identifiers/scenario_mapping.csv
+591	./data/premise_provenance.csv
+8059	./data/si_static_sheets.xlsx
+309	./environment.yml
+16637	./export/carbon_mineralization_scenarios.json
+511	./export/renewable_storage_assumptions.csv
+1951254	./outputs/lci_contributions_all_impacts.csv
+2150	./outputs/monte_carlo_analysis/erw_timing_sensitivity_2020_RCP26.csv
+40206	./outputs/monte_carlo_analysis/monte_carlo_convergence.csv
+315323	./outputs/monte_carlo_analysis/monte_carlo_distributions_2020.png
+967412	./outputs/monte_carlo_analysis/monte_carlo_draws_2020_rcp26.csv.gz
+156112	./outputs/monte_carlo_analysis/monte_carlo_intervals_2020.png
+1818	./outputs/monte_carlo_analysis/monte_carlo_metadata.json
+23107	./outputs/monte_carlo_analysis/monte_carlo_summary.csv
+11999	./outputs/monte_carlo_parameter_approval/Monte_Carlo_Parameter_Ranges.xlsx
+20747	./plca_helpers.py
+16629	./renv.lock
+3700	./run_all.sh
+688	./run_figures.sh
+225	./tests/conftest.py
+3384	./tests/test_frozen_results.py
+2062	./tests/test_functional_unit.py
+7496	./tests/test_model.py
+3044	./tests/test_si_builder.py
+3787	./validate_package.py
