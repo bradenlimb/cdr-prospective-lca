@@ -1,4 +1,4 @@
-1016	./.gitignore
+1114	./.gitignore
 3785	./01_import_ecoinvent.py
 2404	./02_create_climate_method.py
 3273	./03_generate_premise_databases.py
@@ -42,7 +42,7 @@
 242010	./Publication/Figures/Figure S - Carbon mineralization scenarios.png
 235479	./Publication/Limb et al - Supplementary Information.xlsx
 23683	./README.md
-31574	./REPRODUCIBILITY_WORKFLOW.md
+31808	./REPRODUCIBILITY_WORKFLOW.md
 532	./R_PACKAGES.txt
 944297	./_Technology Values All.xlsx
 192	./config.example.env
@@ -52,7 +52,7 @@
 43996	./data/background_identifiers/scenario_mapping.csv
 591	./data/premise_provenance.csv
 8059	./data/si_static_sheets.xlsx
-309	./environment.yml
+639	./environment.yml
 16637	./export/carbon_mineralization_scenarios.json
 511	./export/renewable_storage_assumptions.csv
 1951254	./outputs/lci_contributions_all_impacts.csv

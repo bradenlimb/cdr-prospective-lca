@@ -4,10 +4,6 @@ channels:
 dependencies:
   - python=3.11
   - brightway2=2.4.7
-  - bw2data=4.4.4
-  - bw2calc=2.0.2
-  - bw2io=0.9.9
-  - premise=2.2.9
   - pandas=2.2.3
   - numpy=1.26.4
   - openpyxl=3.1.5
@@ -16,3 +12,14 @@ dependencies:
   - tqdm=4.67.1
   - pytest
   - python-dotenv
+  # peewee 4 removed SqliteExtDatabase, which bw2data 4.4.4 imports
+  - peewee=3.17.6
+  - pip
+  # Brightway 2.5 packages and premise are installed from PyPI on top of the
+  # brightway2 metapackage, as in the analysis environment; conda cannot solve
+  # these versions together with brightway2=2.4.7.
+  - pip:
+      - bw2data==4.4.4
+      - bw2calc==2.0.2
+      - bw2io==0.9.9
+      - premise==2.2.9

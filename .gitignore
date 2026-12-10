@@ -35,3 +35,7 @@ Plotting/plot_long_traci_by_input.xlsx
 outputs/monte_carlo_analysis/native_background_library.csv.gz
 outputs/monte_carlo_analysis/cts_distance_factors.csv
 Publication/*Confidential*
+
+# Empty log files that importing premise creates in the working folder
+unlinked.log
+export/logs/

@@ -80,6 +80,10 @@ The current `plca` environment contains:
 - `matplotlib==3.7.1`
 - `IPython==8.30.0`
 - `tqdm==4.67.1`
+- `peewee==3.17.6` (bw2data 4.4.4 does not work with peewee 4)
+
+`bw2data`, `bw2calc`, `bw2io` and `premise` were installed from PyPI on top of the
+conda `brightway2` metapackage; `environment.yml` does the same in its `pip:` section.
 
 Observed R packages include:
 
