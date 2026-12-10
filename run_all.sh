@@ -38,9 +38,19 @@ done
 step() { echo; echo "=== $* ==="; }
 started=$(date +%s)
 
+if [ "$brightway" -eq 1 ]; then
+  step "04a background TRACI factors"; "$PY" 04a_extract_background_factors.py
+  step "04b nickel factors";           "$PY" 04b_extract_nickel_factors.py
+  step "04d CO2 transport and storage"; "$PY" 04d_build_co2_transport_storage.py
+  step "04e PV + LFP electricity";     "$PY" 04e_build_renewable_storage.py
+  step "04f background metadata";      "$PY" 04f_export_background_metadata.py
+fi
+
 # The ecoinvent-derived background factors are not distributed (decision 37).
 # Without them (a public clone), 05a, 05b and 06a cannot run; their committed
-# outputs are used instead and everything downstream still runs.
+# outputs are used instead and everything downstream still runs. The check
+# comes after 04a-04f so that a --brightway run on a fresh clone, which creates
+# these files, goes on to 05a, 05b and 06a.
 licensed=1
 for f in data/derived_licensing_review/Brightway_TRACI-Raw_full_technologies_use.xlsx \
          export/co2_transport_storage_traci.csv export/renewable_storage_traci.csv; do
@@ -49,14 +59,6 @@ done
 if [ "$licensed" -eq 0 ]; then
   echo "ecoinvent-derived factors not found: skipping 05a, 05b and 06a (using committed outputs)."
   echo "Regenerate them with 01-04f and a licensed ecoinvent 3.9.1 copy for a full rerun."
-fi
-
-if [ "$brightway" -eq 1 ]; then
-  step "04a background TRACI factors"; "$PY" 04a_extract_background_factors.py
-  step "04b nickel factors";           "$PY" 04b_extract_nickel_factors.py
-  step "04d CO2 transport and storage"; "$PY" 04d_build_co2_transport_storage.py
-  step "04e PV + LFP electricity";     "$PY" 04e_build_renewable_storage.py
-  step "04f background metadata";      "$PY" 04f_export_background_metadata.py
 fi
 
 if [ "$licensed" -eq 1 ]; then

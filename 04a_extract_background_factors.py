@@ -188,6 +188,9 @@ def main(only=None):
     industrial["Global warming"] = 0.5
     frames["Industrial CO2"] = industrial
 
+    # The output folder is git-ignored (decision 37), so it does not exist in a
+    # fresh clone; create it before writing.
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with pd.ExcelWriter(OUTPUT, engine="openpyxl") as writer:
         for sheet_name, frame in frames.items():
             frame.to_excel(writer, sheet_name=sheet_name)

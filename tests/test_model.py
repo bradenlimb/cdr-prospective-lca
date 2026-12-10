@@ -125,11 +125,14 @@ def test_cts_excludes_initial_compression():
     kept = stages["Premise part kept (kg CO2e/kg)"]
     removed = stages["Initial compression removed (kg CO2e/kg)"]
     whole = stages["Premise activity, whole (kg CO2e/kg)"]
-    assert (kept + removed - whole).abs().max() < 1e-12
+    # The stages come from separate LCA solves, so they add up only to solver
+    # precision; a rebuilt environment differs by ~1e-9 relative. Check to
+    # 1e-8 relative, the agreed reproduction target.
+    assert ((kept + removed - whole).abs() / whole.abs()).max() < 1e-8
     assert ((removed / whole) > 0.85).all()
     total = kept + stages["150 km increment excl. leakage (kg CO2e/kg)"] + stages["150 km leakage (kg CO2e/kg)"]
     cts = pd.read_csv(ph.CTS_FACTORS, index_col=0)["Global warming"].reindex(stages.index)
-    assert (total - cts).abs().max() < 1e-12
+    assert ((total - cts).abs() / cts.abs()).max() < 1e-8
 
 
 def test_biomass_cultivation_matches_buried_biomass(model):
