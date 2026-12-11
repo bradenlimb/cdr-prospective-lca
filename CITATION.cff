@@ -3,8 +3,8 @@ message: "If you use this code or data, please cite the article and this reposit
 title: "Prospective life cycle assessment of four carbon dioxide removal pathways: code and data"
 type: software
 license: MIT
-version: "0.1.0"
-date-released: "2026-11-16"
+version: "1.0.0"
+date-released: "2026-12-11"
 repository-code: "https://github.com/bradenlimb/cdr-prospective-lca"
 keywords:
   - carbon dioxide removal

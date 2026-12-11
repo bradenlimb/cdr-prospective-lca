@@ -2,7 +2,7 @@
 3785	./01_import_ecoinvent.py
 2404	./02_create_climate_method.py
 3273	./03_generate_premise_databases.py
-9938	./04a_extract_background_factors.py
+10116	./04a_extract_background_factors.py
 5930	./04b_extract_nickel_factors.py
 10447	./04d_build_co2_transport_storage.py
 7786	./04e_build_renewable_storage.py
@@ -22,7 +22,7 @@
 5249	./Plotting/fig5_monte_carlo_violin.R
 58537	./Plotting/lci_contributions_long.csv
 57380	./Plotting/plot_long_traci_by_tech.xlsx
-2360040	./Plotting/plot_long_traci_by_tech_sensitivity.xlsx
+2200634	./Plotting/plot_long_traci_by_tech_sensitivity.xlsx
 33955	./Publication/Figures/Figure 1 - system boundaries.drawio
 953214	./Publication/Figures/Figure 1 - system boundaries.png
 654674	./Publication/Figures/Figure 2 - Combined Figure with Labels USE.png
@@ -66,11 +66,11 @@
 11999	./outputs/monte_carlo_parameter_approval/Monte_Carlo_Parameter_Ranges.xlsx
 20747	./plca_helpers.py
 16629	./renv.lock
-3700	./run_all.sh
+3834	./run_all.sh
 688	./run_figures.sh
 225	./tests/conftest.py
 3384	./tests/test_frozen_results.py
 2062	./tests/test_functional_unit.py
-7496	./tests/test_model.py
+7730	./tests/test_model.py
 3044	./tests/test_si_builder.py
 3787	./validate_package.py
