@@ -473,9 +473,16 @@ See [`REPRODUCIBILITY_WORKFLOW.md`](REPRODUCIBILITY_WORKFLOW.md) for:
 
 ## Citation
 
-If you use this repository, cite the accompanying manuscript and archived
-repository release. The final manuscript citation and repository DOI should be
-added here after publication and archival release.
+If you use this repository, cite the accompanying manuscript and this archived
+release:
+
+Limb, B. J.; Rustandi, R. A.; Morimoto, S.; Ghaderi, S.; Zhang, W.; Quinn, J. C.
+Prospective life cycle assessment of four carbon dioxide removal pathways: code
+and data (v1.0.0). Zenodo, 2026.
+[doi:10.5281/zenodo.25099618](https://doi.org/10.5281/zenodo.25099618)
+
+The manuscript is under review at *Environmental Science & Technology*; its
+citation will be added here after publication.
 
 The prospective background databases were generated with `premise`. Please
 also cite the `premise` software and its associated scientific publication as
@@ -509,8 +516,8 @@ Sources for each foreground inventory value are on the source sheets of
 
 ## Release status
 
-This repository is a reproducibility package prepared for manuscript
-resubmission. The premise version (2.2.9) and the licenses (MIT code,
-CC BY 4.0 data) are settled, and ecoinvent-derived files are not published
-(decision 37). Before assigning a permanent DOI: make the repository public,
-archive a release on Zenodo, and add the final paper citation.
+This repository is a reproducibility package that accompanies the manuscript
+resubmission. Version 1.0.0 was archived on Zenodo on 2026-12-11
+([doi:10.5281/zenodo.25099618](https://doi.org/10.5281/zenodo.25099618)). The
+premise version (2.2.9) and the licenses (MIT code, CC BY 4.0 data) are settled,
+and ecoinvent-derived files are not published (decision 37).

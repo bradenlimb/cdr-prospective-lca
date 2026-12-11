@@ -13,7 +13,7 @@
 33543	./06a_monte_carlo_analysis.py
 3501	./06b_erw_timing_sensitivity.py
 68789	./07_build_supporting_information.py
-2054	./CITATION.cff
+2085	./CITATION.cff
 1068	./LICENSE
 1202	./LICENSE-DATA.md
 14673	./Plotting/fig2_prospective_trajectories.R
@@ -41,7 +41,7 @@
 472634	./Publication/Figures/Figure 5 - Monte Carlo uncertainty.png
 242010	./Publication/Figures/Figure S - Carbon mineralization scenarios.png
 235479	./Publication/Limb et al - Supplementary Information.xlsx
-23683	./README.md
+23965	./README.md
 31808	./REPRODUCIBILITY_WORKFLOW.md
 532	./R_PACKAGES.txt
 944297	./_Technology Values All.xlsx
